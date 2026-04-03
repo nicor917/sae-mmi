@@ -1,0 +1,43 @@
+const accentLight = '#059669';
+const accentDark = '#34d399';
+
+export default {
+  light: {
+    text: '#0a0a0a',
+    background: '#f0f0ee',
+    tint: accentLight,
+    tabIconDefault: '#78716f',
+    tabIconSelected: accentLight,
+    surface: '#fafaf9',
+    border: 'rgba(0, 0, 0, 0.12)',
+    muted: '#57534e',
+    chipInactiveBg: 'rgba(255, 255, 255, 0.78)',
+    bannerWarn: 'rgba(217, 119, 6, 0.12)',
+    bannerWarnBorder: 'rgba(217, 119, 6, 0.35)',
+    linkTintBg: 'rgba(5, 150, 105, 0.1)',
+    headerBorder: 'rgba(0, 0, 0, 0.1)',
+    tableBorder: 'rgba(0, 0, 0, 0.18)',
+    tableHeaderBg: 'rgba(0, 0, 0, 0.06)',
+    tableRowStripe: 'rgba(0, 0, 0, 0.03)',
+    tableAccent: '#171717',
+  },
+  dark: {
+    text: '#fafaf9',
+    background: '#0a0908',
+    tint: accentDark,
+    tabIconDefault: '#737373',
+    tabIconSelected: accentDark,
+    surface: '#171717',
+    border: 'rgba(255, 255, 255, 0.12)',
+    muted: '#a3a3a3',
+    chipInactiveBg: 'rgba(23, 23, 23, 0.92)',
+    bannerWarn: 'rgba(251, 191, 36, 0.12)',
+    bannerWarnBorder: 'rgba(251, 191, 36, 0.28)',
+    linkTintBg: 'rgba(52, 211, 153, 0.12)',
+    headerBorder: 'rgba(255, 255, 255, 0.1)',
+    tableBorder: 'rgba(255, 255, 255, 0.14)',
+    tableHeaderBg: 'rgba(0, 0, 0, 0.35)',
+    tableRowStripe: 'rgba(255, 255, 255, 0.04)',
+    tableAccent: '#e5e5e5',
+  },
+};

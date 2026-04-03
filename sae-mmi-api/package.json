@@ -1,0 +1,15 @@
+{
+  "name": "sae-mmi-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "API SAé — Express (dev) + Spring Boot (Maven)",
+  "scripts": {
+    "start": "node server.mjs",
+    "seed": "node scripts/build-seed.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}

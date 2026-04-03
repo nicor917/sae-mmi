@@ -1,0 +1,2334 @@
+[
+  {
+    "id": "sae303-1",
+    "titre": "SAE 303 — ADJAOUD Rayane",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "ADJAOUD Rayane"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 13.75,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae3031a/800/600",
+      "https://picsum.photos/seed/sae3031b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-2",
+    "titre": "SAE 303 — HUANG Patrick",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "HUANG Patrick"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 11.75,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae3032a/800/600",
+      "https://picsum.photos/seed/sae3032b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-3",
+    "titre": "SAE 303 — NIEWIDZIALA-BECKER Zoran",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "NIEWIDZIALA-BECKER Zoran"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 11.75,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae3033a/800/600",
+      "https://picsum.photos/seed/sae3033b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-4",
+    "titre": "SAE 303 — LOUBARESSE Victor 13",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "LOUBARESSE Victor 13"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 0,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae3034a/800/600",
+      "https://picsum.photos/seed/sae3034b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-5",
+    "titre": "SAE 303 — LUFUNDU Océane",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "LUFUNDU Océane"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 9.75,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae3035a/800/600",
+      "https://picsum.photos/seed/sae3035b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-6",
+    "titre": "SAE 303 — BOREL Maïlys",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "BOREL Maïlys"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 9.25,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae3036a/800/600",
+      "https://picsum.photos/seed/sae3036b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-7",
+    "titre": "SAE 303 — MONNERAT Maxime",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "MONNERAT Maxime"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 10.5,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae3037a/800/600",
+      "https://picsum.photos/seed/sae3037b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-8",
+    "titre": "SAE 303 — DA COSTA Timéo 17",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "DA COSTA Timéo 17"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 0,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae3038a/800/600",
+      "https://picsum.photos/seed/sae3038b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-9",
+    "titre": "SAE 303 — GADAGNI Soumiyya",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "GADAGNI Soumiyya"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 17.25,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae3039a/800/600",
+      "https://picsum.photos/seed/sae3039b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-10",
+    "titre": "SAE 303 — JANVIER Charly 17",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "JANVIER Charly 17"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 0,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30310a/800/600",
+      "https://picsum.photos/seed/sae30310b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-11",
+    "titre": "SAE 303 — TREFFAULT Axel 17",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "TREFFAULT Axel 17"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 0,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30311a/800/600",
+      "https://picsum.photos/seed/sae30311b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-12",
+    "titre": "SAE 303 — MORANCY Manon",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "MORANCY Manon"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 5.25,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30312a/800/600",
+      "https://picsum.photos/seed/sae30312b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-13",
+    "titre": "SAE 303 — ONESTAS Radji",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "ONESTAS Radji"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 5.25,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30313a/800/600",
+      "https://picsum.photos/seed/sae30313b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-14",
+    "titre": "SAE 303 — MAUDET Dylan",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "MAUDET Dylan"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 5.25,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30314a/800/600",
+      "https://picsum.photos/seed/sae30314b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-15",
+    "titre": "SAE 303 — MOYEUX Dorian",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "MOYEUX Dorian"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 5.25,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30315a/800/600",
+      "https://picsum.photos/seed/sae30315b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-16",
+    "titre": "SAE 303 — Enes GÜNDEM",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "Enes GÜNDEM"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 15.25,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30316a/800/600",
+      "https://picsum.photos/seed/sae30316b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-17",
+    "titre": "SAE 303 — Erwan PICARD-ALVAREZ",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "Erwan PICARD-ALVAREZ"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 15.5,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30317a/800/600",
+      "https://picsum.photos/seed/sae30317b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-18",
+    "titre": "SAE 303 — Lucas ROBERT",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "Lucas ROBERT"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 15.25,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30318a/800/600",
+      "https://picsum.photos/seed/sae30318b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-19",
+    "titre": "SAE 303 — Enzo ABDI",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "Enzo ABDI"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 17.75,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30319a/800/600",
+      "https://picsum.photos/seed/sae30319b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-20",
+    "titre": "SAE 303 — CORPET Kilian",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "CORPET Kilian"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 13.25,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30320a/800/600",
+      "https://picsum.photos/seed/sae30320b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-21",
+    "titre": "SAE 303 — THEVIN Alexis 13",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "THEVIN Alexis 13"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 0,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30321a/800/600",
+      "https://picsum.photos/seed/sae30321b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-22",
+    "titre": "SAE 303 — LACHAB Imène",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "LACHAB Imène"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 14.25,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30322a/800/600",
+      "https://picsum.photos/seed/sae30322b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-23",
+    "titre": "SAE 303 — GERANCE Lény",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "GERANCE Lény"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 14.75,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30323a/800/600",
+      "https://picsum.photos/seed/sae30323b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-24",
+    "titre": "SAE 303 — PARADIS Jérémy",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "PARADIS Jérémy"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 10.25,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30324a/800/600",
+      "https://picsum.photos/seed/sae30324b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-25",
+    "titre": "SAE 303 — GIROUX Benjamin",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "GIROUX Benjamin"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 10.25,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30325a/800/600",
+      "https://picsum.photos/seed/sae30325b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-26",
+    "titre": "SAE 303 — SAIDJ Sofiane 14",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "SAIDJ Sofiane 14"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 0,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30326a/800/600",
+      "https://picsum.photos/seed/sae30326b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-27",
+    "titre": "SAE 303 — YO KING CHUEN Darel",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "YO KING CHUEN Darel"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 10.25,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30327a/800/600",
+      "https://picsum.photos/seed/sae30327b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-28",
+    "titre": "SAE 303 — REDOT Naël",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "REDOT Naël"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 10.25,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30328a/800/600",
+      "https://picsum.photos/seed/sae30328b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-29",
+    "titre": "SAE 303 — LAUDET Mathieu 15",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "LAUDET Mathieu 15"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 0,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30329a/800/600",
+      "https://picsum.photos/seed/sae30329b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-30",
+    "titre": "SAE 303 — JOUAN Gregoire",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "JOUAN Gregoire"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 14.75,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30330a/800/600",
+      "https://picsum.photos/seed/sae30330b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-31",
+    "titre": "SAE 303 — GOSMAT Adam",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "GOSMAT Adam"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 14.5,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30331a/800/600",
+      "https://picsum.photos/seed/sae30331b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-32",
+    "titre": "SAE 303 — FARRUGGIA Maxime",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "FARRUGGIA Maxime"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 14.5,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30332a/800/600",
+      "https://picsum.photos/seed/sae30332b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-33",
+    "titre": "SAE 303 — DERENNES Maxime",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "DERENNES Maxime"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 17.75,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30333a/800/600",
+      "https://picsum.photos/seed/sae30333b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-34",
+    "titre": "SAE 303 — KERGASTEL Témi CAN",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "KERGASTEL Témi CAN"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 0,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30334a/800/600",
+      "https://picsum.photos/seed/sae30334b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-35",
+    "titre": "SAE 303 — TOCQUEVILLE Joachim",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "TOCQUEVILLE Joachim"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 12.5,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30335a/800/600",
+      "https://picsum.photos/seed/sae30335b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-36",
+    "titre": "SAE 303 — CHISIU Sébastien",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "CHISIU Sébastien"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 16.25,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30336a/800/600",
+      "https://picsum.photos/seed/sae30336b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-37",
+    "titre": "SAE 303 — DRAME Ibrahim 13",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "DRAME Ibrahim 13"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 0,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30337a/800/600",
+      "https://picsum.photos/seed/sae30337b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-38",
+    "titre": "SAE 303 — CHOUDJAY Dylan",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "CHOUDJAY Dylan"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 11.5,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30338a/800/600",
+      "https://picsum.photos/seed/sae30338b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-39",
+    "titre": "SAE 303 — SAVOURIN Thomas",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "SAVOURIN Thomas"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 11.75,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30339a/800/600",
+      "https://picsum.photos/seed/sae30339b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-40",
+    "titre": "SAE 303 — GUIDDIR Naïm",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "GUIDDIR Naïm"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 11.25,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30340a/800/600",
+      "https://picsum.photos/seed/sae30340b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-41",
+    "titre": "SAE 303 — CHUPIN Nathan 11",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "CHUPIN Nathan 11"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 0,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30341a/800/600",
+      "https://picsum.photos/seed/sae30341b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-42",
+    "titre": "SAE 303 — Maxence COSTE",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "Maxence COSTE"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 16.25,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30342a/800/600",
+      "https://picsum.photos/seed/sae30342b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-43",
+    "titre": "SAE 303 — Samuel RABARIJAONA",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "Samuel RABARIJAONA"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 15.75,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30343a/800/600",
+      "https://picsum.photos/seed/sae30343b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-44",
+    "titre": "SAE 303 — Clément GUESNON 5",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "Clément GUESNON 5"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 0,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30344a/800/600",
+      "https://picsum.photos/seed/sae30344b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-45",
+    "titre": "SAE 303 — Corentin DELEN",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "Corentin DELEN"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 15.75,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30345a/800/600",
+      "https://picsum.photos/seed/sae30345b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-46",
+    "titre": "SAE 303 — SAMOURA Diaba",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "SAMOURA Diaba"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 15.75,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30346a/800/600",
+      "https://picsum.photos/seed/sae30346b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-47",
+    "titre": "SAE 303 — ADMI Séfora 11",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "ADMI Séfora 11"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 0,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30347a/800/600",
+      "https://picsum.photos/seed/sae30347b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-48",
+    "titre": "SAE 303 — GILET Amel",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "GILET Amel"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 15.5,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30348a/800/600",
+      "https://picsum.photos/seed/sae30348b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-49",
+    "titre": "SAE 303 — LEBRETON Laura 14",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "LEBRETON Laura 14"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 0,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30349a/800/600",
+      "https://picsum.photos/seed/sae30349b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-50",
+    "titre": "SAE 303 — LUYEYE POLYDOR Nelly",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "LUYEYE POLYDOR Nelly"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 10.5,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30350a/800/600",
+      "https://picsum.photos/seed/sae30350b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-51",
+    "titre": "SAE 303 — BOULLARD Raphaël",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "BOULLARD Raphaël"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 14.5,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30351a/800/600",
+      "https://picsum.photos/seed/sae30351b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-52",
+    "titre": "SAE 303 — KADI Wassim",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "KADI Wassim"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 11.5,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30352a/800/600",
+      "https://picsum.photos/seed/sae30352b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-53",
+    "titre": "SAE 303 — SIMON-JEAN Leana",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "SIMON-JEAN Leana"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 11.5,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30353a/800/600",
+      "https://picsum.photos/seed/sae30353b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-54",
+    "titre": "SAE 303 — MARTON Eliot",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "MARTON Eliot"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 11.5,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30354a/800/600",
+      "https://picsum.photos/seed/sae30354b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-55",
+    "titre": "SAE 303 — FLEURY Noa 14",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "FLEURY Noa 14"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 0,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30355a/800/600",
+      "https://picsum.photos/seed/sae30355b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-56",
+    "titre": "SAE 303 — ANDOUARD Liam",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "ANDOUARD Liam"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 13.25,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30356a/800/600",
+      "https://picsum.photos/seed/sae30356b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-57",
+    "titre": "SAE 303 — BOUQUET Ethan",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "BOUQUET Ethan"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 14.25,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30357a/800/600",
+      "https://picsum.photos/seed/sae30357b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-58",
+    "titre": "SAE 303 — JEULAND Enzo",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "JEULAND Enzo"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 13.25,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30358a/800/600",
+      "https://picsum.photos/seed/sae30358b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae303-59",
+    "titre": "SAE 303 — TRELLE Florian",
+    "annee": "MMI2",
+    "semestre": "S3",
+    "domaine": "Web",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.03",
+    "auteurs": [
+      "TRELLE Florian"
+    ],
+    "dateDebut": "2024-09-02",
+    "dateFin": "2025-01-17",
+    "noteObtenue": 13.25,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae30359a/800/600",
+      "https://picsum.photos/seed/sae30359b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-1",
+    "titre": "SAE 501 — BEN BOUBAKER Sheinez",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "BEN BOUBAKER Sheinez"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 10.05,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae5011a/800/600",
+      "https://picsum.photos/seed/sae5011b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-2",
+    "titre": "SAE 501 — BAL Zeinabou",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "BAL Zeinabou"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 13.05,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae5012a/800/600",
+      "https://picsum.photos/seed/sae5012b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-3",
+    "titre": "SAE 501 — HOUNSOU Markhus",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "HOUNSOU Markhus"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 12.3,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae5013a/800/600",
+      "https://picsum.photos/seed/sae5013b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-4",
+    "titre": "SAE 501 — MHOUMADI Makine",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "MHOUMADI Makine"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 10.8,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae5014a/800/600",
+      "https://picsum.photos/seed/sae5014b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-5",
+    "titre": "SAE 501 — BUHOT Yanis 12",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "BUHOT Yanis 12"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 0,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae5015a/800/600",
+      "https://picsum.photos/seed/sae5015b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-6",
+    "titre": "SAE 501 — CHAPUT Théo",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "CHAPUT Théo"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 12.38,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae5016a/800/600",
+      "https://picsum.photos/seed/sae5016b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-7",
+    "titre": "SAE 501 — HAMON Alexandre",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "HAMON Alexandre"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 13.13,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae5017a/800/600",
+      "https://picsum.photos/seed/sae5017b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-8",
+    "titre": "SAE 501 — VANDELET Marin 15",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "VANDELET Marin 15"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 0,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae5018a/800/600",
+      "https://picsum.photos/seed/sae5018b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-9",
+    "titre": "SAE 501 — CHTIOUI Ibtissem",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "CHTIOUI Ibtissem"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 13.45,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae5019a/800/600",
+      "https://picsum.photos/seed/sae5019b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-10",
+    "titre": "SAE 501 — GONCALVES Hugo Vitor",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "GONCALVES Hugo Vitor"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 11.7,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50110a/800/600",
+      "https://picsum.photos/seed/sae50110b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-11",
+    "titre": "SAE 501 — PEREIRA Ruben",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "PEREIRA Ruben"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 11.7,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50111a/800/600",
+      "https://picsum.photos/seed/sae50111b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-12",
+    "titre": "SAE 501 — MAHJOUB Assia",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "MAHJOUB Assia"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 10.7,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50112a/800/600",
+      "https://picsum.photos/seed/sae50112b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-13",
+    "titre": "SAE 501 — KONATE Hamed",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "KONATE Hamed"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 10.65,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50113a/800/600",
+      "https://picsum.photos/seed/sae50113b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-14",
+    "titre": "SAE 501 — KECKET-BAKER Trystan",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "KECKET-BAKER Trystan"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 10.4,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50114a/800/600",
+      "https://picsum.photos/seed/sae50114b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-15",
+    "titre": "SAE 501 — MANSOIBOU Warrick",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "MANSOIBOU Warrick"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 10.4,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50115a/800/600",
+      "https://picsum.photos/seed/sae50115b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-16",
+    "titre": "SAE 501 — CHEURFA Liam",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "CHEURFA Liam"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 15.05,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50116a/800/600",
+      "https://picsum.photos/seed/sae50116b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-17",
+    "titre": "SAE 501 — BRUSA Joris",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "BRUSA Joris"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 11.3,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50117a/800/600",
+      "https://picsum.photos/seed/sae50117b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-18",
+    "titre": "SAE 501 — CARPENTIER Timothé",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "CARPENTIER Timothé"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 13.05,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50118a/800/600",
+      "https://picsum.photos/seed/sae50118b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-19",
+    "titre": "SAE 501 — MONLAY Tom",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "MONLAY Tom"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 0,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50119a/800/600",
+      "https://picsum.photos/seed/sae50119b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-20",
+    "titre": "SAE 501 — ZAIEM Sarah",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "ZAIEM Sarah"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 12.75,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50120a/800/600",
+      "https://picsum.photos/seed/sae50120b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-21",
+    "titre": "SAE 501 — BROUILLARD Thilya",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "BROUILLARD Thilya"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 11.75,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50121a/800/600",
+      "https://picsum.photos/seed/sae50121b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-22",
+    "titre": "SAE 501 — BUISSET Nicolas",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "BUISSET Nicolas"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 15.25,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50122a/800/600",
+      "https://picsum.photos/seed/sae50122b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-23",
+    "titre": "SAE 501 — HENRIQUES MATEUS Léonardo",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "HENRIQUES MATEUS Léonardo"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 0,
+    "tauxReussite": 0,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50123a/800/600",
+      "https://picsum.photos/seed/sae50123b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-24",
+    "titre": "SAE 501 — THIABAS HOULAI Keyla",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "THIABAS HOULAI Keyla"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 10.95,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50124a/800/600",
+      "https://picsum.photos/seed/sae50124b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-25",
+    "titre": "SAE 501 — EDDABACHI Younes",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "EDDABACHI Younes"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 10.45,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50125a/800/600",
+      "https://picsum.photos/seed/sae50125b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-26",
+    "titre": "SAE 501 — KOUASSI Emmanuel",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "KOUASSI Emmanuel"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 11.7,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50126a/800/600",
+      "https://picsum.photos/seed/sae50126b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-27",
+    "titre": "SAE 501 — PEREZ SANCHEZ John",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "PEREZ SANCHEZ John"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 12.2,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50127a/800/600",
+      "https://picsum.photos/seed/sae50127b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-28",
+    "titre": "SAE 501 — THEVAKUMAR Aathavan",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "THEVAKUMAR Aathavan"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 15.55,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50128a/800/600",
+      "https://picsum.photos/seed/sae50128b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-29",
+    "titre": "SAE 501 — VIGNESWARAN Abi",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "VIGNESWARAN Abi"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 11.8,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50129a/800/600",
+      "https://picsum.photos/seed/sae50129b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-30",
+    "titre": "SAE 501 — SALAOUDINE Saffana",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "SALAOUDINE Saffana"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 13.8,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50130a/800/600",
+      "https://picsum.photos/seed/sae50130b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-31",
+    "titre": "SAE 501 — BAER Oscar",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "BAER Oscar"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 12.55,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50131a/800/600",
+      "https://picsum.photos/seed/sae50131b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-32",
+    "titre": "SAE 501 — LAWSON Killian",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "LAWSON Killian"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 13.28,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50132a/800/600",
+      "https://picsum.photos/seed/sae50132b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-33",
+    "titre": "SAE 501 — VEOPRASEUTH Nolan",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "VEOPRASEUTH Nolan"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 10.9,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50133a/800/600",
+      "https://picsum.photos/seed/sae50133b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-34",
+    "titre": "SAE 501 — ZENATI Mehdi",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "ZENATI Mehdi"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 12.65,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50134a/800/600",
+      "https://picsum.photos/seed/sae50134b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-35",
+    "titre": "SAE 501 — PREVOST Adrien",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "PREVOST Adrien"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 14.15,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50135a/800/600",
+      "https://picsum.photos/seed/sae50135b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-36",
+    "titre": "SAE 501 — VASANTHAN Luxchan",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "VASANTHAN Luxchan"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 11.55,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50136a/800/600",
+      "https://picsum.photos/seed/sae50136b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-37",
+    "titre": "SAE 501 — KRISHNAKUMAR Abeeschan",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "KRISHNAKUMAR Abeeschan"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 12.8,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50137a/800/600",
+      "https://picsum.photos/seed/sae50137b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-38",
+    "titre": "SAE 501 — ANTUNES Enzo",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "ANTUNES Enzo"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 10.8,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50138a/800/600",
+      "https://picsum.photos/seed/sae50138b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-39",
+    "titre": "SAE 501 — RANNOU Nicolas",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "RANNOU Nicolas"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 10.3,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50139a/800/600",
+      "https://picsum.photos/seed/sae50139b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-40",
+    "titre": "SAE 501 — BALDINETTI Mattéo",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "BALDINETTI Mattéo"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 15.95,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50140a/800/600",
+      "https://picsum.photos/seed/sae50140b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-41",
+    "titre": "SAE 501 — DINH Ken",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "DINH Ken"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 18.7,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50141a/800/600",
+      "https://picsum.photos/seed/sae50141b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-42",
+    "titre": "SAE 501 — ROURE Vincent",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "ROURE Vincent"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 15.45,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50142a/800/600",
+      "https://picsum.photos/seed/sae50142b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-43",
+    "titre": "SAE 501 — SEGHIRI Marwan",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "SEGHIRI Marwan"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 13.45,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50143a/800/600",
+      "https://picsum.photos/seed/sae50143b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-44",
+    "titre": "SAE 501 — CAMELIN Yannis",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "CAMELIN Yannis"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 14.05,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50144a/800/600",
+      "https://picsum.photos/seed/sae50144b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-45",
+    "titre": "SAE 501 — RAKOTOMAVO Mathias",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "RAKOTOMAVO Mathias"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 13.8,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50145a/800/600",
+      "https://picsum.photos/seed/sae50145b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-46",
+    "titre": "SAE 501 — SOM Yohan",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "SOM Yohan"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 15.18,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50146a/800/600",
+      "https://picsum.photos/seed/sae50146b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  },
+  {
+    "id": "sae501-47",
+    "titre": "SAE 501 — LOPERE Alexandre",
+    "annee": "MMI3",
+    "semestre": "S5",
+    "domaine": "Développement",
+    "competences": "Développement web (interface et serveur)",
+    "ue": "R6.05",
+    "auteurs": [
+      "LOPERE Alexandre"
+    ],
+    "dateDebut": "2025-01-06",
+    "dateFin": "2025-04-30",
+    "noteObtenue": 13.55,
+    "tauxReussite": 100,
+    "imagesIllustration": [
+      "https://picsum.photos/seed/sae50147a/800/600",
+      "https://picsum.photos/seed/sae50147b/800/450"
+    ],
+    "lienSite": "https://www.iut.univ-paris-est.fr/",
+    "lienProductions": "https://github.com/"
+  }
+]

@@ -1,0 +1,16 @@
+node_modules/
+**/node_modules/
+target/
+.expo/
+dist/
+web-build/
+.kotlin/
+.idea/
+*.iml
+.DS_Store
+*.tsbuildinfo
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.env*.local
+.metro-health-check*
